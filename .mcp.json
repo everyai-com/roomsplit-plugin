@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "roomsplit": {
+      "type": "http",
+      "url": "https://room-split.magicteams.ai/mcp"
+    }
+  }
+}

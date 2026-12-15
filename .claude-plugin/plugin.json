@@ -1,0 +1,26 @@
+{
+  "name": "roomsplit",
+  "version": "1.0.0",
+  "description": "Split rent and utilities: split rent, split utilities, settle up, roommate agreement.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://room-split.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/roomsplit-plugin",
+  "license": "MIT",
+  "keywords": [
+    "agreement",
+    "rent",
+    "roommate",
+    "settle",
+    "split",
+    "utilities",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "RoomSplit",
+  "documentationUrl": "https://room-split.magicteams.ai/",
+  "supportUrl": "https://room-split.magicteams.ai/support",
+  "privacyPolicyUrl": "https://room-split.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://room-split.magicteams.ai/terms"
+}

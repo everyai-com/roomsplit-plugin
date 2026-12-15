@@ -1,0 +1,14 @@
+{
+  "name": "roomsplit",
+  "description": "RoomSplit: Split rent and utilities.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "roomsplit",
+      "source": "./",
+      "description": "Split rent and utilities: split rent, split utilities, settle up, roommate agreement."
+    }
+  ]
+}
