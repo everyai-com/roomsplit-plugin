@@ -1,6 +1,6 @@
 {
   "name": "roomsplit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Split rent and utilities: split rent, split utilities, settle up, roommate agreement.",
   "author": {
     "name": "Magicteams AI"

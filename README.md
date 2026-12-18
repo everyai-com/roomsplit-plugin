@@ -4,14 +4,8 @@ Split rent and utilities. A Claude plugin by Magicteams AI that connects the Roo
 
 Tools: Split rent, Split utilities, Settle up, Roommate agreement.
 
-- Website: https://room-split.magicteams.ai/
-- Privacy: https://room-split.magicteams.ai/privacy
-- Terms: https://room-split.magicteams.ai/terms
-- Support: https://room-split.magicteams.ai/support
+The website, privacy policy, terms and support page are listed in this plugin's manifest.
 
-Install in Claude Code:
+## Install in Claude Code
 
-```
-/plugin marketplace add everyai-com/roomsplit-plugin
-/plugin install roomsplit@roomsplit
-```
+Add this repository as a plugin marketplace in Claude Code, then install the plugin from it.
